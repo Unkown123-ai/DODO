@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إلى دودو ♥️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Tahoma,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+text-align:center;
+}
+
+/* الخلفية */
+.background{
+position:fixed;
+top:-10%;
+left:-10%;
+width:120%;
+height:120%;
+background:url("dodo.jpg") center center/cover no-repeat;
+filter:brightness(0.35);
+z-index:-2;
+animation:bgMove 18s ease-in-out infinite alternate;
+}
+
+@keyframes bgMove{
+0%{
+transform:scale(1);
+}
+50%{
+transform:scale(1.08) translateX(-20px);
+}
+100%{
+transform:scale(1.15) translateX(20px);
+}
+}
+
+/* طبقة شفافة */
+.overlay{
+position:fixed;
+inset:0;
+background:rgba(0,0,0,0.25);
+z-index:-1;
+}
+
+/* الرسالة */
+.card{
+width:90%;
+max-width:500px;
+padding:30px;
+border-radius:25px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(10px);
+color:white;
+box-shadow:0 0 25px rgba(255,255,255,.2);
+animation:fadeIn 2s ease;
+}
+
+h1{
+font-size:2.2rem;
+margin-bottom:20px;
+}
+
+.message{
+font-size:1.3rem;
+line-height:2;
+}
+
+.big-heart{
+font-size:85px;
+margin-top:20px;
+animation:pulse 1.5s infinite;
+}
+
+/* القلوب الطايرة */
+.heart{
+position:absolute;
+bottom:-50px;
+opacity:0;
+animation:float 10s linear infinite;
+}
+
+.heart:nth-child(1){left:10%;font-size:25px;}
+.heart:nth-child(2){left:30%;font-size:35px;animation-delay:2s;}
+.heart:nth-child(3){left:50%;font-size:30px;animation-delay:4s;}
+.heart:nth-child(4){left:70%;font-size:40px;animation-delay:1s;}
+.heart:nth-child(5){left:90%;font-size:25px;animation-delay:3s;}
+
+@keyframes float{
+0%{
+transform:translateY(0);
+opacity:0;
+}
+20%{
+opacity:.8;
+}
+100%{
+transform:translateY(-120vh);
+opacity:0;
+}
+}
+
+@keyframes pulse{
+0%{transform:scale(1);}
+50%{transform:scale(1.2);}
+100%{transform:scale(1);}
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* للموبايل */
+@media(max-width:600px){
+
+.card{
+padding:22px;
+}
+
+h1{
+font-size:1.8rem;
+}
+
+.message{
+font-size:1.05rem;
+}
+
+.big-heart{
+font-size:70px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="background"></div>
+<div class="overlay"></div>
+
+<div class="heart">♥️</div>
+<div class="heart">♥️</div>
+<div class="heart">♥️</div>
+<div class="heart">♥️</div>
+<div class="heart">♥️</div>
+
+<div class="card">
+
+<h1>إلى دودو ♥️</h1>
+
+<div class="message">
+أنا بحبك أوي يا دودو ♥️<br><br>
+
+إنت من أكتر الناس اللي بحبها بجد،
+ووجودك بيفرق معايا جدًا ✨<br><br>
+
+شكراً على كل لحظة حلوة،
+وكل ضحكة وكل موقف جمعنا سوا 🫣♥️<br><br>
+
+بحبك يا شقو ♥️
+</div>
+
+<div class="big-heart">♥️</div>
+
+</div>
+
+</body>
+</html>
